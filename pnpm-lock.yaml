@@ -23,6 +23,9 @@ importers:
       '@cp/domain':
         specifier: workspace:*
         version: link:../../packages/domain
+      '@electric-sql/pglite':
+        specifier: ^0.2.17
+        version: 0.2.17
       next:
         specifier: ^15.1.6
         version: 15.5.29(@types/node@22.20.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
