@@ -1,0 +1,5 @@
+questionnaire_id,title,scope,applies_to_category_id,version,approval_status
+QN_CORE_ONBOARD,Core Project Onboarding,onboarding,,1.0,Approved
+QN_EXT_DETAIL,Extension Scope & Constraints,category,CAT_EXT,1.0,Approved
+QN_KIT_DETAIL,Kitchen Renovation Essentials,category,CAT_KIT,1.0,Approved
+QN_BATH_DETAIL,Bathroom Renovation Essentials,category,CAT_BATH,1.0,Draft

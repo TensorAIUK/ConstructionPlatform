@@ -1,0 +1,7 @@
+option_id,question_id,option_label,option_value,display_order,approval_status
+OPT_PLAN_APP,Q_PLAN_STATUS,Yes – Planning / LDC approved,approved,1,Approved
+OPT_PLAN_SUB,Q_PLAN_STATUS,Submitted – awaiting decision,submitted,2,Approved
+OPT_PLAN_NOT,Q_PLAN_STATUS,Not yet started,not_started,3,Approved
+OPT_PLAN_NR,Q_PLAN_STATUS,Not required,not_required,4,Approved
+OPT_BREG_APP,Q_BREGS_STATUS,Full plans / Building Notice submitted,submitted,1,Approved
+OPT_BREG_NOT,Q_BREGS_STATUS,Not yet started,not_started,2,Approved

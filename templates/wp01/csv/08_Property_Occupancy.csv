@@ -1,0 +1,4 @@
+occupancy_id,occupancy_name,programme_impact_note,display_order,approval_status
+OCC_FULL,Occupied throughout works,"Requires dust protection, temporary kitchen/WC, safe access.",1,Approved
+OCC_PART,Partially occupied / moving out for key stages,Coordinate noisy/service-off weeks.,2,Approved
+OCC_VACANT,Vacant / unoccupied,Allows faster sequencing and unrestricted site setup.,3,Approved

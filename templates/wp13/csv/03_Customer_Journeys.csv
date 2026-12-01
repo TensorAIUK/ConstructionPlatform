@@ -1,0 +1,4 @@
+journey_id,actor_role_id,journey_stage,trigger_event,expected_system_action,notification_sent,approval_status
+JRN_ONB_01,ROLE_HOME_OWNER,Onboarding,Homeowner selects Extension + Kitchen,"Merge templates, deduplicate overlapping activities, create Draft project.",In-app welcome + next actions,Approved
+JRN_VAR_01,ROLE_MAIN_CONT,Build,Contractor submits a variation,Record stays 'Submitted'; budget unaffected until Homeowner approves.,Email + Push to Homeowner,Approved
+JRN_DRW_01,ROLE_CONSULTANT,Design / Build,New drawing revision issued,"Mark old revision 'Superseded', notify recipients, log acknowledgements.",Email to assigned contractors,Approved

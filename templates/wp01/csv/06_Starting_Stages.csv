@@ -1,0 +1,6 @@
+starting_stage_id,starting_stage_name,maps_to_stage_id,display_order,approval_status
+START_IDEA,Early idea / exploring feasibility,STG_01_BRIEF,1,Approved
+START_DESIGN,Drawings / planning in progress,STG_02_DESIGN,2,Approved
+START_TENDER,Drawings ready – seeking quotes,STG_03_TENDER,3,Approved
+START_APPOINTED,Contractor appointed – pre-start,STG_04_PRECON,4,Approved
+START_ONSITE,Work already underway on site,STG_05_GROUND,5,Draft

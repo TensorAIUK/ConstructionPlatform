@@ -1,0 +1,11 @@
+stage_id,stage_code,stage_name,description,default_order,version,approval_status
+STG_01_BRIEF,S01,Brief & Feasibility,"Define project scope, budget, and constraints.",1,1.0,Approved
+STG_02_DESIGN,S02,Concept & Technical Design,"Architectural, structural, and planning/building regs.",2,1.0,Approved
+STG_03_TENDER,S03,Tendering & Appointment,"Issue tender packages, compare quotes, appoint contractor.",3,1.0,Approved
+STG_04_PRECON,S04,Pre-Construction & Procurement,"Finalise design planner, long-lead orders, site setup.",4,1.0,Approved
+STG_05_GROUND,S05,Groundworks & Substructure,"Excavation, foundations, below-ground drainage.",5,1.0,Approved
+STG_06_SUPER,S06,Superstructure & Weatherproofing,"Masonry/timber frame, structural steel, roof, windows.",6,1.0,Approved
+STG_07_1STFIX,S07,First Fix Services,"First-fix electrics, plumbing, heating, and ventilation.",7,1.0,Approved
+STG_08_PLASTER,S08,Plastering & Screeding,"Insulation, boarding, skim coat, and floor screed.",8,1.0,Approved
+STG_09_2NDFIX,S09,Second Fix & Finishes,"Kitchen/bathroom fit-out, joinery, tiling, decorating.",9,1.0,Approved
+STG_10_HANDOVER,S10,Snagging & Handover,"Inspections, snagging closure, certificates, handover pack.",10,1.0,Approved

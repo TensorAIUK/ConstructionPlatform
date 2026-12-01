@@ -1,0 +1,8 @@
+perm_id,role_id,module_name,resource_name,can_view,can_create,can_edit,can_approve,can_delete,scope_constraint,hidden_fields,approval_status
+PM_HO_FIN,ROLE_HOME_OWNER,Finance,project_budget,TRUE,TRUE,TRUE,TRUE,FALSE,project_member,,Approved
+PM_MC_FIN,ROLE_MAIN_CONT,Finance,project_budget,FALSE,FALSE,FALSE,FALSE,FALSE,DENY_ALL,"total_budget,contingency",Approved
+PM_MC_VAR,ROLE_MAIN_CONT,Variations,variation_record,TRUE,TRUE,TRUE,FALSE,FALSE,own_or_assigned_contract,,Approved
+PM_HO_VAR,ROLE_HOME_OWNER,Variations,variation_record,TRUE,TRUE,TRUE,TRUE,FALSE,project_member,,Approved
+PM_MC_DRW,ROLE_MAIN_CONT,Documents,drawings,TRUE,FALSE,FALSE,FALSE,FALSE,issued_status_only,draft_revisions,Approved
+PM_SUB_PRG,ROLE_SUBCONT,Programme,activities,TRUE,FALSE,TRUE,FALSE,FALSE,assigned_activities_only,other_trade_costs,Approved
+PM_ORG_PRIV,ROLE_HOME_OWNER,Organisation,org_private_costs,FALSE,FALSE,FALSE,FALSE,FALSE,DENY_ALL,"internal_labour,profit_margin",Approved

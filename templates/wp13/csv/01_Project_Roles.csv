@@ -1,0 +1,8 @@
+role_id,role_name,role_scope,description,approval_status
+ROLE_HOME_OWNER,Homeowner (Project Owner),project,"Full control over project, budget, approvals, and invitations.",Approved
+ROLE_HOME_JOINT,Joint Homeowner,project,Shared homeowner access; configurable approval rights.,Approved
+ROLE_MAIN_CONT,Main Contractor,project,"Manages assigned programme, progress, RFIs, variations, and snagging.",Approved
+ROLE_SUBCONT,Invited Subcontractor,project,"Views issued drawings, assigned tasks, and own snagging items only.",Approved
+ROLE_CONSULTANT,External Consultant (Architect/SE/QS),project,"Reviews drawings, technical RFIs, and inspections.",Approved
+ROLE_ORG_ADMIN,Company Workspace Admin,organisation,"Manages company profile, employees, private costs, and templates.",Draft
+ROLE_STAFF_CONS,Internal Consultancy Staff,platform,Prepares bespoke projects/programmes/tenders when purchased.,Approved

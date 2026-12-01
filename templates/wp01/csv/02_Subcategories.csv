@@ -1,0 +1,8 @@
+subcategory_id,category_id,subcategory_name,requires_planning_check,requires_building_regs_check,display_order,version,approval_status
+SUB_EXT_REAR_1S,CAT_EXT,Single-storey rear extension,TRUE,TRUE,1,1.0,Approved
+SUB_EXT_REAR_2S,CAT_EXT,Two-storey rear extension,TRUE,TRUE,2,1.0,Draft
+SUB_EXT_SIDE_1S,CAT_EXT,Single-storey side return extension,TRUE,TRUE,3,1.0,Draft
+SUB_KIT_FULL,CAT_KIT,Full kitchen replacement (existing layout),FALSE,TRUE,1,1.0,Approved
+SUB_KIT_OPEN,CAT_KIT,Kitchen renovation with wall removal,FALSE,TRUE,2,1.0,Draft
+SUB_BATH_FULL,CAT_BATH,Full bathroom refurbishment,FALSE,TRUE,1,1.0,Approved
+SUB_BATH_WET,CAT_BATH,Wetroom conversion,FALSE,TRUE,2,1.0,Draft

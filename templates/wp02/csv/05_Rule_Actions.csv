@@ -1,0 +1,3 @@
+action_id,question_id,operator,match_value,action,target_ref,approval_status
+ACT_KIT_STRUCT,Q_KIT_WALL,equals,TRUE,suggest_stage,STG_02_DESIGN,Approved
+ACT_PLAN_UNSURE,Q_PLAN_STATUS,is_unsure,UNSURE,trigger_companion,COMP_PLANNING_GUIDE,Approved

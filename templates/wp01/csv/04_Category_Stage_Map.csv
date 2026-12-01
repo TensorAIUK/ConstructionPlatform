@@ -1,0 +1,9 @@
+map_id,category_id,stage_id,stage_order,is_mandatory,notes,approval_status
+MAP_EXT_S01,CAT_EXT,STG_01_BRIEF,1,TRUE,Always required,Approved
+MAP_EXT_S05,CAT_EXT,STG_05_GROUND,5,TRUE,Foundations required for extensions,Approved
+MAP_EXT_S06,CAT_EXT,STG_06_SUPER,6,TRUE,Shell & roof,Approved
+MAP_KIT_S04,CAT_KIT,STG_04_PRECON,2,TRUE,Cabinetry lead time critical,Approved
+MAP_KIT_S07,CAT_KIT,STG_07_1STFIX,3,TRUE,Relocate services before plaster,Approved
+MAP_KIT_S09,CAT_KIT,STG_09_2NDFIX,5,TRUE,Kitchen units & worktops,Approved
+MAP_BATH_S07,CAT_BATH,STG_07_1STFIX,3,TRUE,Concealed valves & waste,Approved
+MAP_BATH_S09,CAT_BATH,STG_09_2NDFIX,5,TRUE,Tiling & sanitaryware,Approved

@@ -1,0 +1,14 @@
+category_id,category_name,description,display_order,is_active,version,approval_status,approved_by,approved_date
+CAT_EXT,Extensions,"Single or multi-storey rear, side, or wrap-around extensions.",1,TRUE,1.0,Approved,Ben Green,2026-12-01
+CAT_LOFT,Loft conversions,"Dormer, hip-to-gable, mansard, or Velux loft conversions.",2,TRUE,1.0,Draft,,
+CAT_GAR,Garage conversions,Converting integral or detached garages into habitable rooms.,3,TRUE,1.0,Draft,,
+CAT_REN,Property renovations,Whole-house or multi-room refurbishment and modernisation.,4,TRUE,1.0,Draft,,
+CAT_KIT,Kitchen renovations,"Full kitchen strip-out, services, cabinetry, and finishes.",5,TRUE,1.0,Approved,Ben Green,2026-12-01
+CAT_BATH,Bathroom renovations,"Bathroom, en-suite, or wetroom strip-out and installation.",6,TRUE,1.0,Approved,Ben Green,2026-12-01
+CAT_STR,Structural alterations,"Load-bearing wall removals, RSJs, and structural openings.",7,TRUE,1.0,Draft,,
+CAT_NEW,New builds,Ground-up construction of a new residential dwelling.,8,TRUE,1.0,Draft,,
+CAT_BSM,Basement construction and conversions,"Basement excavation, underpinning, and waterproofing.",9,TRUE,1.0,Draft,,
+CAT_LAND,Landscaping and external works,"Patios, driveways, drainage, retaining walls, and garden works.",10,TRUE,1.0,Draft,,
+CAT_OUT,Outbuildings and garden rooms,"Garden studios, home offices, and detached outbuildings.",11,TRUE,1.0,Draft,,
+CAT_GEN,General building works,"General repairs, plastering, roofing, and maintenance.",12,TRUE,1.0,Draft,,
+CAT_OTH,Other or bespoke construction projects,Custom residential works not covered by standard categories.,13,TRUE,1.0,Draft,,

@@ -1,0 +1,25 @@
+{
+  "name": "@cp/db",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "main": "./src/index.ts",
+  "types": "./src/index.ts",
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "import:wp": "tsx src/cli-import.ts"
+  },
+  "dependencies": {
+    "@electric-sql/pglite": "^0.2.15",
+    "csv-parse": "^5.6.0",
+    "drizzle-orm": "^0.38.3",
+    "postgres": "^3.4.5",
+    "zod": "^3.24.1"
+  },
+  "devDependencies": {
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.2",
+    "vitest": "^3.0.5"
+  }
+}

@@ -1,0 +1,4 @@
+delivery_method_id,delivery_method_name,description,display_order,approval_status
+DEL_MAIN,Main contractor (single contract),One builder manages all trades and materials.,1,Approved
+DEL_TRADES,Homeowner-managed trades,You appoint and coordinate individual trades directly.,2,Approved
+DEL_ARCH_TRAD,Architect-administered traditional,Architect/PM administers a formal building contract.,3,Draft

@@ -1,0 +1,4 @@
+rule_id,rule_name,condition_expression,rule_action,target_id,rationale,approval_status
+RULE_PW_SEMI,Party Wall check for Semi/Terrace Extension,"category_id == 'CAT_EXT' AND property_type_id IN ('PROP_SEMI','PROP_TERR')",add_flag,CLS_PARTY_WALL,Statutory notice required 1-2 months before excavation.,Approved
+RULE_KIT_NO_GROUND,Skip Groundworks for Kitchen-only,category_id == 'CAT_KIT' AND NOT has_category('CAT_EXT'),exclude_stage,STG_05_GROUND,Internal kitchen refit requires no foundations.,Approved
+RULE_OCC_TEMP,Temp welfare warning if occupied kitchen,category_id == 'CAT_KIT' AND occupancy_id == 'OCC_FULL',warn,WARN_TEMP_KITCHEN,Advise homeowner to plan temporary cooking/washing.,Draft

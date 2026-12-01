@@ -1,0 +1,6 @@
+classification_id,group_name,classification_name,allows_multiple,approval_status
+CLS_CONSERVATION,Statutory,Conservation area,TRUE,Approved
+CLS_LISTED,Statutory,Listed building (Grade I / II* / II),TRUE,Approved
+CLS_PARTY_WALL,Statutory,Party Wall Act applies,TRUE,Approved
+CLS_BUILD_OVER,Statutory,Public sewer build-over agreement,TRUE,Draft
+CLS_RESTRICTED_ACC,Site,Restricted side/rear access,TRUE,Approved

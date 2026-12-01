@@ -1,0 +1,3 @@
+rule_id,target_question_id,condition_question_id,operator,condition_value,action,approval_status
+BR_HIDE_PLAN_BATH,Q_PLAN_STATUS,Q_PROP_TYPE,not_equals,PROP_LISTED,show,Draft
+BR_EXT_FOUND_SHOW,Q_EXT_FOUND,Q_PLAN_STATUS,not_equals,not_required,show,Approved

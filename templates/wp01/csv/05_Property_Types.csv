@@ -1,0 +1,6 @@
+property_type_id,property_type_name,typical_constraints,display_order,approval_status
+PROP_DET,Detached house,Generally good side access; check PD/planning.,1,Approved
+PROP_SEMI,Semi-detached house,Party Wall Act likely for extensions/lofts.,2,Approved
+PROP_TERR,Terraced house,Restricted rear access; Party Wall Act on both sides.,3,Approved
+PROP_FLAT,Flat or maisonette,Leasehold freeholder consent & noise/hours rules.,4,Draft
+PROP_BUNG,Bungalow,Roof structure & drainage checks.,5,Draft
