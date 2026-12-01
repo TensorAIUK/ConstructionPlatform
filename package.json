@@ -4,7 +4,8 @@
   "version": "0.1.0",
   "scripts": {
     "dev": "pnpm --filter @cp/web dev",
-    "build": "pnpm -r build",
+    "build": "pnpm --filter @cp/web build",
+    "start": "pnpm --filter @cp/web start",
     "test": "pnpm -r test",
     "typecheck": "pnpm -r typecheck",
     "import:wp": "pnpm --filter @cp/db import:wp"
